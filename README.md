@@ -211,6 +211,7 @@ The base is upstream `halideworks/gloam` at commit `264b7e6` ("Apply SDR calibra
 - **Scheduled night brightness and longer fades.** Each night schedule row has a brightness target as well as a temperature, and fades run up to 12 hours (the upstream limit is 120 minutes). Fade lengths over 120 minutes now survive a restart.
 - **S-curve fades.** Colour and brightness fades follow a smoothstep curve in Kelvin instead of a straight line in mired, which dropped fast at the start and crawled at the end.
 - **Open file location.** Calibration Profiles has a button that opens Explorer with the selected profile file highlighted.
+- **Colour conflict warning.** If another program, such as DisplayCAL's Profile Loader, keeps resetting the gamma ramp and makes the screen flash, Gloam names it and says how to stop it. See [Troubleshooting](docs/troubleshooting.md#the-screen-flashes-between-normal-and-corrected-colors).
 - **Fork releases.** Updates come from this fork's releases. Builds are unsigned.
 - **ArgyllCMS from winget.** Gloam finds installs under the winget package folders (`GraemeGill.ArgyllCMS_*`).
 
